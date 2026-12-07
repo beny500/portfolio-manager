@@ -1,140 +1,140 @@
 {
   "provider": "Stooq / Yahoo Finance + BCE",
-  "updatedAt": "2026-12-07T22:29:56.216222+00:00",
+  "updatedAt": "2026-12-07T23:43:44.220762+00:00",
   "quotes": [
     {
       "id": "29d9080b61124bde88ab4ba406c39390",
-      "nativePrice": 5.699999809265137,
+      "nativePrice": 5.760000228881836,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 5.69999981,
-      "date": "2026-12-07",
+      "priceEur": 5.76000023,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "a4146082f43e4a4eafd0ea6dd27eb2fe",
-      "nativePrice": 6.659999847412109,
+      "nativePrice": 6.739999771118164,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 6.65999985,
-      "date": "2026-12-07",
+      "priceEur": 6.73999977,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "97bac9a6ab3a45b4ad5ac710a55dd683",
-      "nativePrice": 55.20000076293945,
+      "nativePrice": 54.70000076293945,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 55.20000076,
-      "date": "2026-12-07",
+      "priceEur": 54.70000076,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "a1f12e09ada34a1a97315cdd82fcd5ff",
-      "nativePrice": 57.63999938964844,
+      "nativePrice": 57.400001525878906,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 57.63999939,
-      "date": "2026-12-07",
+      "priceEur": 57.40000153,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "6af821fab515476fab6fc591bab30363",
-      "nativePrice": 82.80000305175781,
+      "nativePrice": 82.18000030517578,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 82.80000305,
-      "date": "2026-12-07",
+      "priceEur": 82.18000031,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "d50c7480a5f048b1b2095c6bc2a7c89e",
-      "nativePrice": 63.70000076293945,
+      "nativePrice": 64.0,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 63.70000076,
-      "date": "2026-12-07",
+      "priceEur": 64.0,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "08140f86e9554422b23fe617e2c82c3d",
-      "nativePrice": 939.0,
+      "nativePrice": 921.5999755859375,
       "currency": "DKK",
       "fxRate": 7.4734,
-      "priceEur": 125.64562314,
-      "date": "2026-12-07",
+      "priceEur": 123.31736232,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "5f7bc5c82556419980f98b491dc1c84a",
-      "nativePrice": 20.100000381469727,
+      "nativePrice": 20.600000381469727,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 20.10000038,
-      "date": "2026-12-07",
+      "priceEur": 20.60000038,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "b88ea3d2bd3a4ec384115756694aba3c",
-      "nativePrice": 72.0999984741211,
+      "nativePrice": 71.30000305175781,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 72.09999847,
-      "date": "2026-12-07",
+      "priceEur": 71.30000305,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "67348ac8c3574bc39a42863f98758641",
-      "nativePrice": 399.0,
+      "nativePrice": 396.6499938964844,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 399.0,
-      "date": "2026-12-07",
+      "priceEur": 396.6499939,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "12595d177d504e21af5a3cb52d09baca",
-      "nativePrice": 126.05000305175781,
+      "nativePrice": 127.8499984741211,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 126.05000305,
-      "date": "2026-12-07",
+      "priceEur": 127.84999847,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "ad22f8d11e864e89875e0a39240a47a3",
-      "nativePrice": 37.0,
+      "nativePrice": 36.86000061035156,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 37.0,
-      "date": "2026-12-07",
+      "priceEur": 36.86000061,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "30414e363bba42b1b28c2293556c2792",
-      "nativePrice": 1.7480000257492065,
+      "nativePrice": 1.75,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 1.74800003,
-      "date": "2026-12-07",
+      "priceEur": 1.75,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "680d8576b01649beb5a8b3b1ebac9579",
-      "nativePrice": 25.18000030517578,
+      "nativePrice": 25.15999984741211,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 25.18000031,
-      "date": "2026-12-07",
+      "priceEur": 25.15999985,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "c597ea38152941c5a56f1464796e5a1e",
-      "nativePrice": 22.8700008392334,
+      "nativePrice": 22.399999618530273,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 22.87000084,
-      "date": "2026-12-07",
+      "priceEur": 22.39999962,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
@@ -148,38 +148,38 @@
     },
     {
       "id": "b158bcebf02747f88a0dd13b07fc474f",
-      "nativePrice": 38.529998779296875,
+      "nativePrice": 39.540000915527344,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 38.52999878,
-      "date": "2026-12-07",
+      "priceEur": 39.54000092,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "07acb504a21e4b8c913311f6e83c7d46",
-      "nativePrice": 111.13999938964844,
+      "nativePrice": 111.12000274658203,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 111.13999939,
-      "date": "2026-12-07",
+      "priceEur": 111.12000275,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "ede6b79f74a44190af4b0c0a5faa8ba3",
-      "nativePrice": 92.5,
+      "nativePrice": 91.94000244140625,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 92.5,
-      "date": "2026-12-07",
+      "priceEur": 91.94000244,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "88b420f7b44f4d058dbe88cf94415c95",
-      "nativePrice": 3.1530001163482666,
+      "nativePrice": 3.177999973297119,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 3.15300012,
-      "date": "2026-12-07",
+      "priceEur": 3.17799997,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
@@ -211,11 +211,11 @@
     },
     {
       "id": "44c7ef3e5e6a4711bdc3a2e40b0a783c",
-      "nativePrice": 45.54999923706055,
+      "nativePrice": 45.61000061035156,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 45.54999924,
-      "date": "2026-12-07",
+      "priceEur": 45.61000061,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
@@ -364,20 +364,20 @@
     },
     {
       "id": "ae30c75bffe64fe286ae5bf19c4661c1",
-      "nativePrice": 54.81999969482422,
+      "nativePrice": 55.2400016784668,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 54.81999969,
-      "date": "2026-12-07",
+      "priceEur": 55.24000168,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "11dd0a858f3c4a6db2b417aa713135de",
-      "nativePrice": 13.149999618530273,
+      "nativePrice": 12.800000190734863,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 13.14999962,
-      "date": "2026-12-07",
+      "priceEur": 12.80000019,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
@@ -463,11 +463,11 @@
     },
     {
       "id": "5240e78af23e47aebbd1796cae85f6e6",
-      "nativePrice": 4.440000057220459,
+      "nativePrice": 4.432000160217285,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 4.44000006,
-      "date": "2026-12-07",
+      "priceEur": 4.43200016,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
@@ -490,11 +490,11 @@
     },
     {
       "id": "2385a1e507b64344a528407fe481d3f6",
-      "nativePrice": 24.2549991607666,
+      "nativePrice": 24.065000534057617,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 24.25499916,
-      "date": "2026-12-07",
+      "priceEur": 24.06500053,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
@@ -503,34 +503,34 @@
       "currency": "EUR",
       "fxRate": 1.0,
       "priceEur": 8.60000038,
-      "date": "2026-12-07",
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "b378920b02bd4ae08f503ec10cbdce66",
-      "nativePrice": 11.942000389099121,
+      "nativePrice": 12.152000427246094,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 11.94200039,
-      "date": "2026-12-07",
+      "priceEur": 12.15200043,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "a98d58ebd19d4b87b6e3165a4167b413",
-      "nativePrice": 4.753499984741211,
+      "nativePrice": 4.813499927520752,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 4.75349998,
-      "date": "2026-12-07",
+      "priceEur": 4.81349993,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
       "id": "247b384785884b399e2a8f93d65b4e30",
-      "nativePrice": 8.748000144958496,
+      "nativePrice": 8.723999977111816,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 8.74800014,
-      "date": "2026-12-07",
+      "priceEur": 8.72399998,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
@@ -571,11 +571,11 @@
     },
     {
       "id": "521945c789dc4f6eaed8b71073ffea59",
-      "nativePrice": 171.60000610351562,
+      "nativePrice": 175.97999572753906,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 171.6000061,
-      "date": "2026-12-07",
+      "priceEur": 175.97999573,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
@@ -634,11 +634,11 @@
     },
     {
       "id": "30344aed81f34d16b677d1ff61835412",
-      "nativePrice": 2.98799991607666,
+      "nativePrice": 3.005000114440918,
       "currency": "EUR",
       "fxRate": 1.0,
-      "priceEur": 2.98799992,
-      "date": "2026-12-07",
+      "priceEur": 3.00500011,
+      "date": "2026-12-04",
       "source": "Yahoo Finance (unofficial chart endpoint)"
     },
     {
